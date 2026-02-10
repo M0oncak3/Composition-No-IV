@@ -1,0 +1,40 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    width: 589px;
+    height: 589px;
+    display: grid;
+    grid-template-columns: 143px 353px 65px;
+    grid-template-rows: 188px 213px 160px;
+    background-color: #10100F;
+    gap: 14px;
+}
+
+.box {
+    background-color: #E1E1E1;
+}
+
+.red {
+    background-color: #A70A10;
+    border-bottom: 10px solid #10100F;
+}
+
+.white1 {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.blue {
+    background-color: #043593;
+}
+
+.yellow {
+    background-color: #EDD058;
+}
+
